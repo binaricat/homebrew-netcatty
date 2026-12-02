@@ -1,9 +1,9 @@
 cask "netcatty" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.98"
-  sha256 arm:   "29891a1d7435835e6d38f4e5da2cd846c430124975342dd9d117a8b6a566dbc4",
-         intel: "90d9876c55de8b322e988ea8f79667a7b2168d0c1810075bb13006440fbcd95b"
+  version "1.1.99"
+  sha256 arm:   "6497ec630aaf747a648a7edf54957ba8734085ef8d4a042f7a3f707aa9187403",
+         intel: "9d26d2384d27653117c0da41eb6821f98e255a0f58c723ad3c674014d83e6bde"
 
   url "https://github.com/binaricat/Netcatty/releases/download/v#{version}/Netcatty-#{version}-mac-#{arch}.dmg"
   name "Netcatty"
